@@ -188,8 +188,9 @@ h3.sub { margin: 48px 0 12px; font-size: 1.35rem; }
 /* Partner overview (home) */
 .partner-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .partner-card { gap: 4px; }
-.partner-card-logo { display: grid; place-items: center start; height: 84px; margin-bottom: 10px; }
+.partner-card-logo { display: grid; place-items: center start; height: 100px; margin-bottom: 10px; }
 .partner-card-logo img { max-height: 72px; max-width: 200px; width: auto; height: auto; object-fit: contain; }
+.partner-card-logo img.logo-seal { max-height: 100px; }
 .partner-card-logo .partner-logo-text { width: auto; min-height: 0; padding: 12px 20px; font-size: 1.15rem; }
 .partner-card strong { color: var(--navy); line-height: 1.35; }
 .partner-card-meta { font-size: 0.88rem; color: var(--muted); }
@@ -240,6 +241,7 @@ h3.sub { margin: 48px 0 12px; font-size: 1.35rem; }
 }
 .partner-logo { display: grid; place-items: center; min-height: 110px; }
 .partner-logo img { max-width: 100%; max-height: 110px; width: auto; height: auto; object-fit: contain; }
+.partner-logo img.logo-seal { max-height: 150px; }
 .partner-logo-text {
   display: grid; place-items: center; width: 100%; min-height: 110px; padding: 10px;
   border: 1px dashed var(--line); border-radius: var(--radius); background: var(--bg-alt);
@@ -291,6 +293,7 @@ h3.sub { margin: 48px 0 12px; font-size: 1.35rem; }
   .partner { grid-template-columns: 1fr; gap: 16px; padding: 20px; }
   .partner-logo { justify-items: start; min-height: 0; }
   .partner-logo img { max-height: 80px; }
+  .partner-logo img.logo-seal { max-height: 110px; }
   .partner-logo-text { min-height: 70px; }
   .wp { padding: 18px; }
   .wp-facts div, .partner-facts div { grid-template-columns: 1fr; }
